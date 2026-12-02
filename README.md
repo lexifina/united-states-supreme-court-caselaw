@@ -1,6 +1,6 @@
 # US case law: the Supreme Court of the United States
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the Supreme Court of the United States, United States, which global-law reads at `united-states/supreme-court/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the Supreme Court of the United States, United States, which global-law reads at `united-states/federal/supreme-court/caselaw/`.
 
 Every published opinion of the Supreme Court of the United States in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 328,247 decisions from 1791-01-01 to the end of the source.
